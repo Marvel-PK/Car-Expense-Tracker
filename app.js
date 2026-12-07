@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://add_here';
-const SUPABASE_KEY = 'add_here';
+const SUPABASE_URL = 'https://fmneyepckbzvbsbbxnyi.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_qMEMv_K6Uzg6vvASTFMvvQ_puageRPR';
 
 const statusEl = document.getElementById('status');
 let db;
